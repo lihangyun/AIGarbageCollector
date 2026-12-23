@@ -1,0 +1,5 @@
+# 运行依赖（可选：Windows 上未安装时也会自动回退到标准 Win32 SHFileOperationW 移入回收站）
+send2trash>=1.8.2
+
+# 打包依赖（仅在构建 Windows .exe 时需要）
+pyinstaller>=6.0.0
